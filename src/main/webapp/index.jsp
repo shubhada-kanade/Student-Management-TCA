@@ -5,7 +5,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Student Management-TCA</title>
 </head>
 <body class="d-flex justify-content-center align-items-center vh-100">
 
